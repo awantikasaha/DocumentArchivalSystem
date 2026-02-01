@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document Archival System</title>
+
+    {% load static %}
+
+    <link rel="stylesheet" href="{% static 'documents/style.css' %}">
+</head>
+<body>
+{% csrf_token %}
+
+<h2>📁 Document Archival System</h2><button onclick="logout()">Logout</button>
+<input type="file" id="fileInput">
+<button onclick="uploadDocument()">Upload</button>
+
+<hr>
+
+<div class="container">
+    <div class="documents">
+        <h3>Uploaded Documents</h3>
+        <div id="documentList"></div>
+    </div>
+
+    <div class="preview">
+        <h3>Preview</h3>
+        <div id="previewArea">Select a document</div>
+    </div>
+</div>
+
+<script src="{% static 'documents/script.js' %}"></script>
+</body>
+</html>
